@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stl-to-gif"
+version = "0.1.0"
+description = "Convert an STL file to a rotating GIF animation using PyVista"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "Pavel Karoukin"}
+]
+dependencies = [
+    "pyvista",
+    "imageio"
+]
+
+[project.scripts]
+stl_to_gif = "stl_to_gif:main"
